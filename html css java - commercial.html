@@ -1,0 +1,1850 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commercial Properties For Sale in Cambodia | CambodiaHousing.com</title>
+    <meta name="description" content="Find commercial properties for sale in Cambodia. Browse office spaces, retail shops, warehouses, and commercial buildings across Phnom Penh, Siem Reap, and more.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* CSS Variables for Theme Colors */
+        :root {
+            --primary-blue: #1a4b8c;
+            --secondary-blue: #2c6cb0;
+            --accent-yellow: #f9c80e;
+            --white: #ffffff;
+            --light-gray: #f5f5f5;
+            --dark-gray: #333333;
+            --text-color: #444444;
+        }
+
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: var(--accent-yellow);
+            color: var(--dark-gray);
+            border: none;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: #e6b80a;
+            transform: translateY(-2px);
+        }
+
+        .btn-primary {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: #153a6e;
+        }
+
+        .section-title {
+            text-align: center;
+            margin: 50px 0 30px;
+            color: var(--primary-blue);
+            font-size: 28px;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo h1 {
+            color: var(--primary-blue);
+            font-size: 24px;
+        }
+
+        .logo span {
+            color: var(--accent-yellow);
+        }
+
+        .user-actions {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .language-selector {
+            display: flex;
+            gap: 8px;
+        }
+
+        .language-selector button {
+            background: none;
+            border: 1px solid var(--primary-blue);
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: all 0.3s;
+        }
+
+        .language-selector button.active {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .language-selector button:hover:not(.active) {
+            background-color: #f0f0f0;
+        }
+
+        .user-actions a {
+            font-weight: 500;
+        }
+
+        .user-actions .btn {
+            padding: 8px 15px;
+            font-size: 14px;
+        }
+
+        .main-nav ul {
+            display: flex;
+            background-color: var(--primary-blue);
+        }
+
+        .main-nav li {
+            position: relative;
+        }
+
+        .main-nav a {
+            display: block;
+            padding: 15px 20px;
+            color: var(--white);
+            font-weight: 500;
+            transition: background-color 0.3s;
+        }
+
+        .main-nav a:hover,
+        .main-nav a.active {
+            background-color: var(--secondary-blue);
+        }
+
+        /* Page Header */
+        .page-header {
+            background: linear-gradient(rgba(26, 75, 140, 0.8), rgba(26, 75, 140, 0.9)), url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80') no-repeat center center;
+            background-size: cover;
+            color: var(--white);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .page-header p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Main Content Layout */
+        .main-content {
+            margin: 30px 0;
+        }
+
+        /* Listings Header */
+        .listings-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .listings-header h2 {
+            font-size: 22px;
+            color: var(--primary-blue);
+        }
+
+        .results-count {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .sort-options {
+            display: flex;
+            gap: 15px;
+            font-size: 14px;
+        }
+
+        .sort-options select {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            background-color: white;
+            font-size: 14px;
+        }
+
+        /* 8x4 Grid Layout */
+        .commercial-properties-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(8, auto);
+            gap: 20px;
+        }
+
+        .property-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s;
+            border: 1px solid #eaeaea;
+        }
+
+        .property-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .property-image {
+            height: 160px;
+            background-color: #eee;
+            position: relative;
+            background: linear-gradient(45deg, #f0f0f0, #e0e0e0);
+        }
+
+        .property-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: var(--accent-yellow);
+            color: var(--dark-gray);
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 12px;
+        }
+
+        .property-featured {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 12px;
+        }
+
+        .property-details {
+            padding: 15px;
+        }
+
+        .property-date {
+            font-size: 11px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+
+        .property-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--primary-blue);
+            line-height: 1.3;
+            height: 40px;
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+        }
+
+        .property-location {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .property-location i {
+            margin-right: 5px;
+            color: var(--primary-blue);
+        }
+
+        .property-features {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .property-price {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 10px;
+        }
+
+        .property-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .property-actions .btn {
+            flex: 1;
+            text-align: center;
+            padding: 8px;
+            font-size: 14px;
+        }
+
+        /* Pagination */
+        .pagination {
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+            gap: 5px;
+        }
+
+        .pagination a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            color: var(--text-color);
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+
+        .pagination a:hover,
+        .pagination a.active {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            border-color: var(--primary-blue);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 50px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .footer-column h3 {
+            margin-bottom: 20px;
+            font-size: 18px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background-color: var(--accent-yellow);
+        }
+
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-column a:hover {
+            color: var(--accent-yellow);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: all 0.3s;
+        }
+
+        .social-links a:hover {
+            background-color: var(--accent-yellow);
+            color: var(--dark-gray);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 14px;
+        }
+
+        /* ENHANCED STYLES */
+
+        /* Loading animation for property cards */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .property-card {
+            animation: fadeIn 0.5s ease-out;
+        }
+
+        /* Filter section styles */
+        .filter-section {
+            background-color: var(--light-gray);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+
+        .filter-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 15px;
+        }
+
+        .filter-group {
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .filter-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+            color: var(--dark-gray);
+        }
+
+        .filter-group select,
+        .filter-group input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .filter-actions {
+            display: flex;
+            gap: 10px;
+            justify-content: flex-end;
+        }
+
+        /* Property image placeholder with icons */
+        .property-image {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 40px;
+        }
+
+        /* Property type icons */
+        .property-type-icon {
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            background-color: rgba(255, 255, 255, 0.8);
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+        }
+
+        /* Price range slider */
+        .price-range {
+            margin-top: 10px;
+        }
+
+        .price-range-values {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 5px;
+            font-size: 12px;
+            color: #666;
+        }
+
+        /* Saved properties indicator */
+        .save-property {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: none;
+            border: none;
+            font-size: 20px;
+            color: #ccc;
+            cursor: pointer;
+            transition: color 0.3s;
+            z-index: 10;
+        }
+
+        .save-property.saved {
+            color: #e74c3c;
+        }
+
+        /* Modal styles */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            max-width: 500px;
+            width: 90%;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+        }
+
+        .modal-close {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 24px;
+            cursor: pointer;
+            color: #666;
+        }
+
+        /* Toast notification */
+        .toast {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 4px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+            z-index: 3000;
+            display: none;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .toast.success {
+            background-color: #2ecc71;
+        }
+
+        .toast.error {
+            background-color: #e74c3c;
+        }
+
+        /* Loading spinner */
+        .loading-spinner {
+            display: none;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .spinner {
+            border: 4px solid rgba(0, 0, 0, 0.1);
+            border-left-color: var(--primary-blue);
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 1200px) {
+            .commercial-properties-grid {
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: repeat(10, auto);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .header-top {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .main-nav ul {
+                flex-wrap: wrap;
+            }
+            
+            .commercial-properties-grid {
+                grid-template-columns: repeat(2, 1fr);
+                grid-template-rows: repeat(16, auto);
+            }
+            
+            .listings-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 15px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 30px;
+            }
+            
+            .commercial-properties-grid {
+                grid-template-columns: 1fr;
+                grid-template-rows: repeat(32, auto);
+            }
+            
+            .sort-options {
+                width: 100%;
+                justify-content: space-between;
+            }
+            
+            .filter-row {
+                flex-direction: column;
+            }
+            
+            .filter-group {
+                min-width: 100%;
+            }
+            
+            .filter-actions {
+                justify-content: stretch;
+            }
+            
+            .filter-actions .btn {
+                flex: 1;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .main-nav ul {
+                flex-direction: column;
+            }
+            
+            .main-nav li {
+                width: 100%;
+            }
+            
+            .user-actions {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .property-actions {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1>Cambodia<span>Housing</span>.com</h1>
+                </div>
+                <div class="user-actions">
+                    <div class="language-selector">
+                        <button class="active">English</button>
+                        <button>ខ្មែរ</button>
+                    </div>
+                    <a href="#">Sign In</a>
+                    <a href="#" class="btn">Post Property</a>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="for-rent.html">For Rent</a></li>
+                    <li><a href="for-sale.html">For Sale</a></li>
+                    <li><a href="apartment-condo.html">Apartment/Condo</a></li>
+                    <li><a href="commercial.html" class="active">Commercial</a></li>
+                    <li><a href="land.html">Land</a></li>
+                    <li><a href="agents.html">Agents</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Commercial Properties For Sale in Cambodia</h1>
+            <p>Find your perfect commercial property from our extensive collection of office spaces, retail shops, warehouses, and commercial buildings</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="main-content">
+            <!-- Filter Section -->
+            <div class="filter-section">
+                <h3>Filter Properties</h3>
+                <div class="filter-row">
+                    <div class="filter-group">
+                        <label for="property-type">Property Type</label>
+                        <select id="property-type">
+                            <option value="all">All Types</option>
+                            <option value="office">Office</option>
+                            <option value="retail">Retail</option>
+                            <option value="warehouse">Warehouse</option>
+                            <option value="factory">Factory</option>
+                            <option value="commercial">Commercial Building</option>
+                            <option value="land">Commercial Land</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="location">Location</label>
+                        <select id="location">
+                            <option value="all">All Locations</option>
+                            <option value="phnom-penh">Phnom Penh</option>
+                            <option value="siem-reap">Siem Reap</option>
+                            <option value="sihanoukville">Sihanoukville</option>
+                            <option value="battambang">Battambang</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="price-range">Price Range</label>
+                        <select id="price-range">
+                            <option value="all">Any Price</option>
+                            <option value="0-200000">Under $200,000</option>
+                            <option value="200000-500000">$200,000 - $500,000</option>
+                            <option value="500000-1000000">$500,000 - $1,000,000</option>
+                            <option value="1000000+">Over $1,000,000</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="filter-actions">
+                    <button class="btn" id="apply-filters">Apply Filters</button>
+                    <button class="btn btn-primary" id="reset-filters">Reset</button>
+                </div>
+            </div>
+
+            <!-- Property Listings -->
+            <main class="listings">
+                <div class="listings-header">
+                    <div>
+                        <h2>Commercial Properties For Sale</h2>
+                        <div class="results-count">Showing 1-32 of 128 properties</div>
+                    </div>
+                    <div class="sort-options">
+                        <select id="sort-properties">
+                            <option>Sort by: Newest</option>
+                            <option>Price: Low to High</option>
+                            <option>Price: High to Low</option>
+                            <option>Most Popular</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="commercial-properties-grid">
+                    <!-- Property 1 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <div class="property-featured">Featured</div>
+                            <button class="save-property" data-property-id="0"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 1 day ago</div>
+                            <h3 class="property-title">Commercial Building in Central Market Area</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Central Market, Phnom Penh
+                            </div>
+                            <div class="property-features">Commercial • 4 Floors • 600 m² • Prime Location</div>
+                            <div class="property-price">$1,200,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 2 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="1"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 2 days ago</div>
+                            <h3 class="property-title">Modern Office Space in Business District</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Daun Penh, Phnom Penh
+                            </div>
+                            <div class="property-features">Office • 200 m² • 8 Rooms • Premium Location</div>
+                            <div class="property-price">$450,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 3 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <div class="property-featured">Featured</div>
+                            <button class="save-property" data-property-id="2"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 3 days ago</div>
+                            <h3 class="property-title">Retail Space in Popular Shopping Area</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> BKK1, Phnom Penh
+                            </div>
+                            <div class="property-features">Retail • 150 m² • High Foot Traffic • Main Road</div>
+                            <div class="property-price">$680,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 4 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="3"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 4 days ago</div>
+                            <h3 class="property-title">Warehouse for Industrial Use</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Sen Sok, Phnom Penh
+                            </div>
+                            <div class="property-features">Warehouse • 800 m² • Loading Dock • Good Access</div>
+                            <div class="property-price">$350,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 5 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="4"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 5 days ago</div>
+                            <h3 class="property-title">Modern Shophouse for Business</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Toul Kork, Phnom Penh
+                            </div>
+                            <div class="property-features">Shophouse • 3 Floors • 150 m² • Commercial Area</div>
+                            <div class="property-price">$320,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 6 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="5"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 6 days ago</div>
+                            <h3 class="property-title">Commercial Land for Development</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Meanchey, Phnom Penh
+                            </div>
+                            <div class="property-features">Land • 1000 m² • Commercial Zone • Main Road</div>
+                            <div class="property-price">$280,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 7 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="6"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 1 week ago</div>
+                            <h3 class="property-title">Restaurant Space with Kitchen</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Riverside, Phnom Penh
+                            </div>
+                            <div class="property-features">Restaurant • 300 m² • Fully Equipped • Tourist Area</div>
+                            <div class="property-price">$550,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 8 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <div class="property-featured">Featured</div>
+                            <button class="save-property" data-property-id="7"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 1 week ago</div>
+                            <h3 class="property-title">Office Building in Financial District</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Koh Pich, Phnom Penh
+                            </div>
+                            <div class="property-features">Office • 5 Floors • 800 m² • Premium Location</div>
+                            <div class="property-price">$1,500,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 9 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="8"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 1 week ago</div>
+                            <h3 class="property-title">Showroom Space for Automotive Business</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Russian Blvd, Phnom Penh
+                            </div>
+                            <div class="property-features">Showroom • 500 m² • High Ceiling • Main Road</div>
+                            <div class="property-price">$420,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 10 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="9"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 2 weeks ago</div>
+                            <h3 class="property-title">Commercial Space in Siem Reap</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Siem Reap
+                            </div>
+                            <div class="property-features">Commercial • 120 m² • Tourist Area • Good Location</div>
+                            <div class="property-price">$180,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 11 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="10"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 2 weeks ago</div>
+                            <h3 class="property-title">Factory Building with Office Space</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Chom Chao, Phnom Penh
+                            </div>
+                            <div class="property-features">Factory • 1200 m² • Office Included • Industrial Zone</div>
+                            <div class="property-price">$650,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 12 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="11"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 2 weeks ago</div>
+                            <h3 class="property-title">Retail Shop in Aeon Mall</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Toul Kork, Phnom Penh
+                            </div>
+                            <div class="property-features">Retail • 80 m² • Mall Location • High Foot Traffic</div>
+                            <div class="property-price">$380,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 13 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="12"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 3 weeks ago</div>
+                            <h3 class="property-title">Co-Working Space Business</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> 7 Makara, Phnom Penh
+                            </div>
+                            <div class="property-features">Co-Working • 400 m² • 50 Desks • Fully Furnished</div>
+                            <div class="property-price">$520,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 14 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="13"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 3 weeks ago</div>
+                            <h3 class="property-title">Hotel Building in Tourist Area</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Sihanoukville
+                            </div>
+                            <div class="property-features">Hotel • 3 Floors • 20 Rooms • Beach Area</div>
+                            <div class="property-price">$850,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 15 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="14"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 3 weeks ago</div>
+                            <h3 class="property-title">Commercial Space for Pharmacy</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Boeung Keng Kang, Phnom Penh
+                            </div>
+                            <div class="property-features">Commercial • 60 m² • Medical License • Residential Area</div>
+                            <div class="property-price">$190,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 16 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="15"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 4 weeks ago</div>
+                            <h3 class="property-title">Warehouse with Office</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Chbar Ampov, Phnom Penh
+                            </div>
+                            <div class="property-features">Warehouse • 600 m² • Office Space • Good Access</div>
+                            <div class="property-price">$320,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 17 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="16"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 4 weeks ago</div>
+                            <h3 class="property-title">Commercial Building in Battambang</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Battambang
+                            </div>
+                            <div class="property-features">Commercial • 3 Floors • 400 m² • Central Location</div>
+                            <div class="property-price">$280,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 18 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="17"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 1 month ago</div>
+                            <h3 class="property-title">Office Space with Meeting Rooms</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Daun Penh, Phnom Penh
+                            </div>
+                            <div class="property-features">Office • 180 m² • 3 Meeting Rooms • Furnished</div>
+                            <div class="property-price">$380,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 19 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="18"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 1 month ago</div>
+                            <h3 class="property-title">Retail Space for Fashion Business</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> BKK1, Phnom Penh
+                            </div>
+                            <div class="property-features">Retail • 100 m² • Premium Location • Fashion District</div>
+                            <div class="property-price">$420,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 20 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="19"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 1 month ago</div>
+                            <h3 class="property-title">Commercial Land for Hotel Development</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Kep
+                            </div>
+                            <div class="property-features">Land • 2000 m² • Sea View • Tourism Zone</div>
+                            <div class="property-price">$350,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 21 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="20"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 1 month ago</div>
+                            <h3 class="property-title">Showroom for Electronics Business</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Central Market, Phnom Penh
+                            </div>
+                            <div class="property-features">Showroom • 200 m² • High Visibility • Electronics Area</div>
+                            <div class="property-price">$480,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 22 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="21"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 2 months ago</div>
+                            <h3 class="property-title">Office Space in Mixed-Use Building</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Koh Pich, Phnom Penh
+                            </div>
+                            <div class="property-features">Office • 150 m² • Modern Building • Amenities</div>
+                            <div class="property-price">$320,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 23 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="22"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 2 months ago</div>
+                            <h3 class="property-title">Commercial Space for Restaurant</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> BKK1, Phnom Penh
+                            </div>
+                            <div class="property-features">Restaurant • 150 m² • Kitchen • High Foot Traffic</div>
+                            <div class="property-price">$450,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 24 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="23"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 2 months ago</div>
+                            <h3 class="property-title">Warehouse in Industrial Zone</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Special Economic Zone, Phnom Penh
+                            </div>
+                            <div class="property-features">Warehouse • 1000 m² • Industrial Zone • Logistics</div>
+                            <div class="property-price">$580,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 25 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="24"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 2 months ago</div>
+                            <h3 class="property-title">Retail Space in Shopping Mall</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Sorya Mall, Phnom Penh
+                            </div>
+                            <div class="property-features">Retail • 50 m² • Mall Location • High Customer Traffic</div>
+                            <div class="property-price">$280,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 26 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="25"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 3 months ago</div>
+                            <h3 class="property-title">Commercial Building with Parking</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Toul Kork, Phnom Penh
+                            </div>
+                            <div class="property-features">Commercial • 3 Floors • 500 m² • 10 Car Parking</div>
+                            <div class="property-price">$620,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 27 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="26"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 3 months ago</div>
+                            <h3 class="property-title">Office Space for Startup Company</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Boeung Keng Kang, Phnom Penh
+                            </div>
+                            <div class="property-features">Office • 120 m² • Open Plan • Modern Design</div>
+                            <div class="property-price">$250,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 28 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="27"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 3 months ago</div>
+                            <h3 class="property-title">Commercial Space in Kampong Cham</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Kampong Cham
+                            </div>
+                            <div class="property-features">Commercial • 100 m² • Central Market • Good Business</div>
+                            <div class="property-price">$120,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 29 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="28"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 4 months ago</div>
+                            <h3 class="property-title">Factory with Production Line</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Special Economic Zone, Sihanoukville
+                            </div>
+                            <div class="property-features">Factory • 1500 m² • Production Equipment • Export Zone</div>
+                            <div class="property-price">$950,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 30 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="29"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 4 months ago</div>
+                            <h3 class="property-title">Commercial Space for Supermarket</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Sen Sok, Phnom Penh
+                            </div>
+                            <div class="property-features">Commercial • 800 m² • High Ceiling • Residential Area</div>
+                            <div class="property-price">$520,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 31 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="30"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 4 months ago</div>
+                            <h3 class="property-title">Office Building with Retail Space</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Koh Pich, Phnom Penh
+                            </div>
+                            <div class="property-features">Mixed-Use • 6 Floors • 1200 m² • Premium Location</div>
+                            <div class="property-price">$1,800,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Property 32 -->
+                    <div class="property-card">
+                        <div class="property-image">
+                            <div class="property-badge">For Sale</div>
+                            <button class="save-property" data-property-id="31"><i class="far fa-heart"></i></button>
+                        </div>
+                        <div class="property-details">
+                            <div class="property-date">Posted: 5 months ago</div>
+                            <h3 class="property-title">Commercial Space for Car Showroom</h3>
+                            <div class="property-location">
+                                <i class="fas fa-map-marker-alt"></i> Russian Blvd, Phnom Penh
+                            </div>
+                            <div class="property-features">Showroom • 400 m² • High Visibility • Automotive Area</div>
+                            <div class="property-price">$480,000</div>
+                            <div class="property-actions">
+                                <a href="#" class="btn">View Details</a>
+                                <a href="#" class="btn btn-primary">Contact Seller</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination">
+                    <a href="#" class="active">1</a>
+                    <a href="#">2</a>
+                    <a href="#">3</a>
+                    <a href="#">4</a>
+                    <a href="#">5</a>
+                    <a href="#">Next</a>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>About CambodiaHousing</h3>
+                    <p>Cambodia's premier real estate platform connecting buyers, sellers, renters, and agents across the country.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="for-rent.html">For Rent</a></li>
+                        <li><a href="for-sale.html">For Sale</a></li>
+                        <li><a href="apartment-condo.html">Apartment/Condo</a></li>
+                        <li><a href="commercial.html">Commercial</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Commercial Property Types</h3>
+                    <ul>
+                        <li><a href="#">Office Spaces</a></li>
+                        <li><a href="#">Retail Shops</a></li>
+                        <li><a href="#">Warehouses</a></li>
+                        <li><a href="#">Factories</a></li>
+                        <li><a href="#">Commercial Land</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li>📍 Unit 812, #DDT Tower, Diamond Island, Khan Chamkar Mon, Phnom Penh</li>
+                        <li>📞 +855 95 789 219</li>
+                        <li>✉️ cam.properties168@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CambodiaHousing.com. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Enhanced JavaScript for CambodiaHousing.com
+
+        document.addEventListener('DOMContentLoaded', function() {
+            // Property data (in a real app, this would come from an API)
+            const properties = Array.from(document.querySelectorAll('.property-card'));
+            
+            // Initialize saved properties from localStorage
+            initializeSavedProperties();
+            
+            // Add event listeners
+            setupEventListeners();
+            
+            // Initialize saved properties
+            function initializeSavedProperties() {
+                const savedProperties = JSON.parse(localStorage.getItem('savedProperties')) || [];
+                
+                properties.forEach((property, index) => {
+                    // Mark as saved if in localStorage
+                    const saveBtn = property.querySelector('.save-property');
+                    if (savedProperties.includes(index.toString())) {
+                        saveBtn.classList.add('saved');
+                        saveBtn.innerHTML = '<i class="fas fa-heart"></i>';
+                    }
+                });
+            }
+            
+            // Setup event listeners
+            function setupEventListeners() {
+                // Filter buttons
+                document.getElementById('apply-filters').addEventListener('click', applyFilters);
+                document.getElementById('reset-filters').addEventListener('click', resetFilters);
+                
+                // Sort functionality
+                const sortSelect = document.getElementById('sort-properties');
+                sortSelect.addEventListener('change', sortProperties);
+                
+                // Save property functionality
+                document.addEventListener('click', function(e) {
+                    if (e.target.closest('.save-property')) {
+                        e.preventDefault();
+                        e.stopPropagation();
+                        toggleSaveProperty(e.target.closest('.save-property'));
+                    }
+                });
+                
+                // Property card click
+                properties.forEach(property => {
+                    property.addEventListener('click', function(e) {
+                        // Don't trigger if clicking on buttons
+                        if (!e.target.closest('.btn') && !e.target.closest('.save-property')) {
+                            showPropertyDetails(this);
+                        }
+                    });
+                });
+                
+                // Pagination
+                document.querySelectorAll('.pagination a').forEach(link => {
+                    link.addEventListener('click', function(e) {
+                        e.preventDefault();
+                        // In a real implementation, this would load the appropriate page
+                        showToast('Loading page ' + this.textContent, 'success');
+                    });
+                });
+                
+                // Language selector
+                document.querySelectorAll('.language-selector button').forEach(button => {
+                    button.addEventListener('click', function() {
+                        document.querySelectorAll('.language-selector button').forEach(btn => {
+                            btn.classList.remove('active');
+                        });
+                        this.classList.add('active');
+                        // In a real implementation, this would change the language
+                        showToast('Language changed to ' + this.textContent, 'success');
+                    });
+                });
+            }
+            
+            // Apply filters
+            function applyFilters() {
+                const propertyType = document.getElementById('property-type').value;
+                const location = document.getElementById('location').value;
+                const priceRange = document.getElementById('price-range').value;
+                
+                properties.forEach(property => {
+                    let showProperty = true;
+                    
+                    // Filter by property type
+                    if (propertyType !== 'all') {
+                        const propertyFeatures = property.querySelector('.property-features').textContent.toLowerCase();
+                        if (!propertyFeatures.includes(propertyType)) {
+                            showProperty = false;
+                        }
+                    }
+                    
+                    // Filter by location
+                    if (location !== 'all') {
+                        const propertyLocation = property.querySelector('.property-location').textContent.toLowerCase();
+                        if (location === 'other') {
+                            if (propertyLocation.includes('phnom penh') || 
+                                propertyLocation.includes('siem reap') || 
+                                propertyLocation.includes('sihanoukville') || 
+                                propertyLocation.includes('battambang')) {
+                                showProperty = false;
+                            }
+                        } else if (!propertyLocation.includes(location)) {
+                            showProperty = false;
+                        }
+                    }
+                    
+                    // Filter by price range
+                    if (priceRange !== 'all') {
+                        const propertyPriceText = property.querySelector('.property-price').textContent;
+                        const propertyPrice = parseInt(propertyPriceText.replace(/[^0-9]/g, ''));
+                        
+                        switch(priceRange) {
+                            case '0-200000':
+                                if (propertyPrice > 200000) showProperty = false;
+                                break;
+                            case '200000-500000':
+                                if (propertyPrice < 200000 || propertyPrice > 500000) showProperty = false;
+                                break;
+                            case '500000-1000000':
+                                if (propertyPrice < 500000 || propertyPrice > 1000000) showProperty = false;
+                                break;
+                            case '1000000+':
+                                if (propertyPrice < 1000000) showProperty = false;
+                                break;
+                        }
+                    }
+                    
+                    // Show or hide property
+                    property.style.display = showProperty ? 'block' : 'none';
+                });
+                
+                // Update results count
+                updateResultsCount();
+                showToast('Filters applied successfully', 'success');
+            }
+            
+            // Reset filters
+            function resetFilters() {
+                document.getElementById('property-type').value = 'all';
+                document.getElementById('location').value = 'all';
+                document.getElementById('price-range').value = 'all';
+                
+                properties.forEach(property => {
+                    property.style.display = 'block';
+                });
+                
+                updateResultsCount();
+                showToast('Filters reset', 'success');
+            }
+            
+            // Sort properties
+            function sortProperties() {
+                const sortBy = this.value;
+                const propertiesContainer = document.querySelector('.commercial-properties-grid');
+                const propertyArray = Array.from(properties);
+                
+                switch(sortBy) {
+                    case 'Price: Low to High':
+                        propertyArray.sort((a, b) => {
+                            const priceA = parseInt(a.querySelector('.property-price').textContent.replace(/[^0-9]/g, ''));
+                            const priceB = parseInt(b.querySelector('.property-price').textContent.replace(/[^0-9]/g, ''));
+                            return priceA - priceB;
+                        });
+                        break;
+                    case 'Price: High to Low':
+                        propertyArray.sort((a, b) => {
+                            const priceA = parseInt(a.querySelector('.property-price').textContent.replace(/[^0-9]/g, ''));
+                            const priceB = parseInt(b.querySelector('.property-price').textContent.replace(/[^0-9]/g, ''));
+                            return priceB - priceA;
+                        });
+                        break;
+                    case 'Newest':
+                        // In a real implementation, this would sort by date
+                        // For now, we'll just reverse the array to simulate this
+                        propertyArray.reverse();
+                        break;
+                }
+                
+                // Clear and re-append sorted properties
+                propertiesContainer.innerHTML = '';
+                propertyArray.forEach(property => {
+                    propertiesContainer.appendChild(property);
+                });
+                
+                showToast(`Sorted by: ${sortBy}`, 'success');
+            }
+            
+            // Toggle save property
+            function toggleSaveProperty(saveButton) {
+                const propertyId = saveButton.getAttribute('data-property-id');
+                let savedProperties = JSON.parse(localStorage.getItem('savedProperties')) || [];
+                
+                if (saveButton.classList.contains('saved')) {
+                    // Remove from saved
+                    savedProperties = savedProperties.filter(id => id !== propertyId);
+                    saveButton.classList.remove('saved');
+                    saveButton.innerHTML = '<i class="far fa-heart"></i>';
+                    showToast('Property removed from saved list', 'success');
+                } else {
+                    // Add to saved
+                    savedProperties.push(propertyId);
+                    saveButton.classList.add('saved');
+                    saveButton.innerHTML = '<i class="fas fa-heart"></i>';
+                    showToast('Property saved to your list', 'success');
+                }
+                
+                localStorage.setItem('savedProperties', JSON.stringify(savedProperties));
+            }
+            
+            // Show property details (modal)
+            function showPropertyDetails(propertyElement) {
+                // In a real implementation, this would show a detailed modal with more information
+                const title = propertyElement.querySelector('.property-title').textContent;
+                const price = propertyElement.querySelector('.property-price').textContent;
+                const location = propertyElement.querySelector('.property-location').textContent;
+                
+                // Create modal
+                const modal = document.createElement('div');
+                modal.className = 'modal';
+                modal.style.display = 'flex';
+                modal.innerHTML = `
+                    <div class="modal-content">
+                        <span class="modal-close">&times;</span>
+                        <h2>${title}</h2>
+                        <p><strong>Price:</strong> ${price}</p>
+                        <p><strong>Location:</strong> ${location}</p>
+                        <p>This is a detailed view of the property. In a real implementation, this would include more images, detailed descriptions, contact information, and more.</p>
+                        <div style="margin-top: 20px;">
+                            <button class="btn btn-primary" style="margin-right: 10px;">Contact Seller</button>
+                            <button class="btn">Schedule Viewing</button>
+                        </div>
+                    </div>
+                `;
+                
+                document.body.appendChild(modal);
+                
+                // Close modal events
+                modal.querySelector('.modal-close').addEventListener('click', function() {
+                    document.body.removeChild(modal);
+                });
+                
+                modal.addEventListener('click', function(e) {
+                    if (e.target === modal) {
+                        document.body.removeChild(modal);
+                    }
+                });
+            }
+            
+            // Update results count
+            function updateResultsCount() {
+                const visibleProperties = properties.filter(property => 
+                    property.style.display !== 'none'
+                ).length;
+                
+                const resultsCount = document.querySelector('.results-count');
+                resultsCount.textContent = `Showing 1-${visibleProperties} of ${visibleProperties} properties`;
+            }
+            
+            // Show toast notification
+            function showToast(message, type = 'success') {
+                // Remove existing toast
+                const existingToast = document.querySelector('.toast');
+                if (existingToast) {
+                    document.body.removeChild(existingToast);
+                }
+                
+                // Create new toast
+                const toast = document.createElement('div');
+                toast.className = `toast ${type}`;
+                toast.innerHTML = `
+                    <i class="fas fa-${type === 'success' ? 'check' : 'exclamation'}"></i>
+                    <span>${message}</span>
+                `;
+                
+                document.body.appendChild(toast);
+                
+                // Show toast
+                toast.style.display = 'flex';
+                
+                // Hide after 3 seconds
+                setTimeout(() => {
+                    if (toast.parentNode) {
+                        document.body.removeChild(toast);
+                    }
+                }, 3000);
+            }
+        });
+    </script>
+</body>
+</html>

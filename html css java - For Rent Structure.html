@@ -1,0 +1,1563 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Properties For Rent in Cambodia | CambodiaHousing.com</title>
+    <meta name="description" content="Find rental properties in Cambodia. Browse apartments, houses, condos, commercial spaces, and rooms for rent across Phnom Penh, Siem Reap, and more.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* CSS Variables for Theme Colors */
+        :root {
+            --primary-blue: #1a4b8c;
+            --secondary-blue: #2c6cb0;
+            --accent-yellow: #f9c80e;
+            --white: #ffffff;
+            --light-gray: #f5f5f5;
+            --dark-gray: #333333;
+            --text-color: #444444;
+            --border-color: #e0e0e0;
+            --shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+            --success-green: #28a745;
+            --error-red: #dc3545;
+        }
+
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: var(--accent-yellow);
+            color: var(--dark-gray);
+            border: none;
+            border-radius: 4px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .btn:hover {
+            background-color: #e6b80a;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+        }
+
+        .btn-primary {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: #153a6e;
+        }
+
+        .btn-secondary {
+            background-color: var(--light-gray);
+            color: var(--text-color);
+        }
+
+        .btn-secondary:hover {
+            background-color: #e0e0e0;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            border: 1px solid var(--primary-blue);
+            color: var(--primary-blue);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .section-title {
+            text-align: center;
+            margin: 50px 0 30px;
+            color: var(--primary-blue);
+            font-size: 28px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--accent-yellow);
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--white);
+            box-shadow: var(--shadow);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo h1 {
+            color: var(--primary-blue);
+            font-size: 24px;
+            font-weight: 700;
+        }
+
+        .logo span {
+            color: var(--accent-yellow);
+        }
+
+        .user-actions {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .language-selector {
+            display: flex;
+            gap: 8px;
+        }
+
+        .language-selector button {
+            background: none;
+            border: 1px solid var(--primary-blue);
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+
+        .language-selector button.active {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .language-selector button:hover:not(.active) {
+            background-color: #f0f0f0;
+        }
+
+        .user-actions a {
+            font-weight: 500;
+        }
+
+        .user-actions .btn {
+            padding: 8px 15px;
+            font-size: 14px;
+        }
+
+        .main-nav ul {
+            display: flex;
+            background-color: var(--primary-blue);
+        }
+
+        .main-nav li {
+            position: relative;
+        }
+
+        .main-nav a {
+            display: block;
+            padding: 15px 20px;
+            color: var(--white);
+            font-weight: 500;
+            transition: background-color 0.3s;
+        }
+
+        .main-nav a:hover,
+        .main-nav a.active {
+            background-color: var(--secondary-blue);
+        }
+
+        /* Page Header */
+        .page-header {
+            background: linear-gradient(rgba(26, 75, 140, 0.8), rgba(26, 75, 140, 0.9)), url('https://images.unsplash.com/photo-1555854871-d4b5a6c38bc8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80') no-repeat center center;
+            background-size: cover;
+            color: var(--white);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .page-header p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Main Content Layout */
+        .main-content {
+            margin: 30px 0;
+        }
+
+        /* Listings Header */
+        .listings-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .listings-header h2 {
+            font-size: 22px;
+            color: var(--primary-blue);
+        }
+
+        .results-count {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .sort-options {
+            display: flex;
+            gap: 15px;
+            font-size: 14px;
+        }
+
+        .sort-options select {
+            padding: 8px 12px;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            background-color: white;
+            font-size: 14px;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .sort-options select:focus {
+            outline: none;
+            border-color: var(--secondary-blue);
+        }
+
+        /* 8x4 Grid Layout */
+        .rental-properties-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(8, auto);
+            gap: 20px;
+        }
+
+        .property-card {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            transition: var(--transition);
+            border: 1px solid var(--border-color);
+            cursor: pointer;
+            position: relative;
+        }
+
+        .property-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .property-image {
+            height: 160px;
+            background-color: #eee;
+            position: relative;
+            background: linear-gradient(45deg, #f0f0f0, #e0e0e0);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 14px;
+        }
+
+        .property-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: var(--accent-yellow);
+            color: var(--dark-gray);
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 12px;
+            z-index: 2;
+        }
+
+        .property-featured {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 12px;
+            z-index: 2;
+        }
+
+        .property-details {
+            padding: 15px;
+        }
+
+        .property-date {
+            font-size: 11px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+
+        .property-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--primary-blue);
+            line-height: 1.3;
+            height: 40px;
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+        }
+
+        .property-location {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .property-location i {
+            margin-right: 5px;
+            color: var(--primary-blue);
+        }
+
+        .property-features {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .property-price {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 10px;
+        }
+
+        .property-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .property-actions .btn {
+            flex: 1;
+            text-align: center;
+            padding: 8px;
+            font-size: 14px;
+        }
+
+        /* Favorite Button */
+        .favorite-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: rgba(255, 255, 255, 0.9);
+            border: none;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: var(--transition);
+            z-index: 3;
+        }
+
+        .favorite-btn:hover {
+            background-color: var(--white);
+            transform: scale(1.1);
+        }
+
+        .favorite-btn i {
+            color: #ccc;
+            transition: var(--transition);
+        }
+
+        .favorite-btn.active i {
+            color: var(--error-red);
+        }
+
+        /* Pagination */
+        .pagination {
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+            gap: 5px;
+        }
+
+        .pagination a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+            color: var(--text-color);
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .pagination a:hover,
+        .pagination a.active {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            border-color: var(--primary-blue);
+        }
+
+        .pagination a.disabled {
+            color: #ccc;
+            pointer-events: none;
+        }
+
+        /* Loading Spinner */
+        .loading {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,.3);
+            border-radius: 50%;
+            border-top-color: #fff;
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Toast Notification */
+        .toast {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: var(--success-green);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 4px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            z-index: 1001;
+            transform: translateY(100px);
+            opacity: 0;
+            transition: transform 0.3s, opacity 0.3s;
+        }
+
+        .toast.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+
+        /* Filter Sidebar */
+        .filter-sidebar {
+            background-color: var(--white);
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+
+        .filter-section {
+            margin-bottom: 20px;
+        }
+
+        .filter-section h3 {
+            font-size: 16px;
+            color: var(--primary-blue);
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .filter-options {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .filter-option {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .filter-option input[type="checkbox"] {
+            width: 16px;
+            height: 16px;
+        }
+
+        .price-range {
+            display: flex;
+            gap: 10px;
+        }
+
+        .price-range input {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid var(--border-color);
+            border-radius: 4px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 50px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .footer-column h3 {
+            margin-bottom: 20px;
+            font-size: 18px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background-color: var(--accent-yellow);
+        }
+
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-column a:hover {
+            color: var(--accent-yellow);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--accent-yellow);
+            color: var(--dark-gray);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 14px;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 1200px) {
+            .rental-properties-grid {
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: repeat(10, auto);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .header-top {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .main-nav ul {
+                flex-wrap: wrap;
+            }
+            
+            .rental-properties-grid {
+                grid-template-columns: repeat(2, 1fr);
+                grid-template-rows: repeat(16, auto);
+            }
+            
+            .listings-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 15px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 30px;
+            }
+            
+            .rental-properties-grid {
+                grid-template-columns: 1fr;
+                grid-template-rows: repeat(32, auto);
+            }
+            
+            .sort-options {
+                width: 100%;
+                justify-content: space-between;
+            }
+            
+            .property-actions {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .main-nav ul {
+                flex-direction: column;
+            }
+            
+            .main-nav li {
+                width: 100%;
+            }
+            
+            .user-actions {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .language-selector {
+                order: 2;
+                width: 100%;
+                justify-content: center;
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1>Cambodia<span>Housing</span>.com</h1>
+                </div>
+                <div class="user-actions">
+                    <div class="language-selector">
+                        <button class="active">English</button>
+                        <button>ខ្មែរ</button>
+                    </div>
+                    <a href="#" class="login-link">Sign In</a>
+                    <a href="#" class="btn post-property-btn">Post Property</a>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="for-rent.html" class="active">For Rent</a></li>
+                    <li><a href="for-sale.html">For Sale</a></li>
+                    <li><a href="apartment-condo.html">Apartment/Condo</a></li>
+                    <li><a href="commercial.html">Commercial</a></li>
+                    <li><a href="land.html">Land</a></li>
+                    <li><a href="agents.html">Agents</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Properties For Rent in Cambodia</h1>
+            <p>Find your perfect rental property from our extensive collection of apartments, houses, condos, and commercial spaces</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="main-content">
+            <!-- Property Listings -->
+            <main class="listings">
+                <div class="listings-header">
+                    <div>
+                        <h2>Rental Properties</h2>
+                        <div class="results-count">Showing <span id="showing-count">1-32</span> of <span id="total-count">245</span> properties</div>
+                    </div>
+                    <div class="sort-options">
+                        <select id="sort-by">
+                            <option value="newest">Sort by: Newest</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="popular">Most Popular</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="rental-properties-grid" id="properties-grid">
+                    <!-- Properties will be loaded by JavaScript -->
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination" id="pagination-container">
+                    <!-- Pagination will be generated by JavaScript -->
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>About CambodiaHousing</h3>
+                    <p>Cambodia's premier real estate platform connecting buyers, sellers, renters, and agents across the country.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="for-rent.html">For Rent</a></li>
+                        <li><a href="for-sale.html">For Sale</a></li>
+                        <li><a href="#">List Your Property</a></li>
+                        <li><a href="#">Find an Agent</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Rental Properties</h3>
+                    <ul>
+                        <li><a href="#">Apartments for Rent</a></li>
+                        <li><a href="#">Houses for Rent</a></li>
+                        <li><a href="#">Condos for Rent</a></li>
+                        <li><a href="#">Commercial Spaces</a></li>
+                        <li><a href="#">Rooms for Rent</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Unit 812, #DDT Tower, Diamond Island, Khan Chamkar Mon, Phnom Penh</li>
+                        <li><i class="fas fa-phone"></i> +855 95 789 219</li>
+                        <li><i class="fas fa-envelope"></i> cam.properties168@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CambodiaHousing.com. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <script>
+        // Sample rental property data
+        const rentalProperties = [
+            {
+                id: 1,
+                title: "Modern Apartment in BKK1 with City View",
+                location: "BKK1, Phnom Penh",
+                price: 850,
+                type: "rent",
+                bedrooms: 2,
+                bathrooms: 2,
+                area: 85,
+                date: "2 hours ago",
+                featured: true,
+                image: "apartment",
+                favorite: false
+            },
+            {
+                id: 2,
+                title: "Cozy Studio Near Russian Market",
+                location: "Toul Tom Poung, Phnom Penh",
+                price: 350,
+                type: "rent",
+                bedrooms: 0,
+                bathrooms: 1,
+                area: 45,
+                date: "1 day ago",
+                featured: false,
+                image: "studio",
+                favorite: false
+            },
+            {
+                id: 3,
+                title: "Luxury Villa with Private Pool",
+                location: "Sen Sok, Phnom Penh",
+                price: 2500,
+                type: "rent",
+                bedrooms: 4,
+                bathrooms: 4,
+                area: 250,
+                date: "2 days ago",
+                featured: true,
+                image: "villa",
+                favorite: false
+            },
+            {
+                id: 4,
+                title: "Spacious Family House with Garden",
+                location: "Chroy Changvar, Phnom Penh",
+                price: 800,
+                type: "rent",
+                bedrooms: 3,
+                bathrooms: 2,
+                area: 150,
+                date: "3 days ago",
+                featured: false,
+                image: "house",
+                favorite: false
+            },
+            {
+                id: 5,
+                title: "Modern Condo in High-Rise Building",
+                location: "Tonle Bassac, Phnom Penh",
+                price: 600,
+                type: "rent",
+                bedrooms: 1,
+                bathrooms: 1,
+                area: 65,
+                date: "3 days ago",
+                featured: false,
+                image: "condo",
+                favorite: false
+            },
+            {
+                id: 6,
+                title: "Commercial Space for Retail Business",
+                location: "Central Market, Phnom Penh",
+                price: 1200,
+                type: "rent",
+                area: 80,
+                date: "4 days ago",
+                featured: false,
+                image: "commercial",
+                favorite: false
+            },
+            {
+                id: 7,
+                title: "Traditional Khmer House for Rent",
+                location: "Siem Reap",
+                price: 300,
+                type: "rent",
+                bedrooms: 2,
+                bathrooms: 1,
+                area: 100,
+                date: "5 days ago",
+                featured: false,
+                image: "house",
+                favorite: false
+            },
+            {
+                id: 8,
+                title: "Beachfront Villa in Sihanoukville",
+                location: "Ochheuteal Beach, Sihanoukville",
+                price: 1800,
+                type: "rent",
+                bedrooms: 3,
+                bathrooms: 3,
+                area: 200,
+                date: "5 days ago",
+                featured: true,
+                image: "villa",
+                favorite: false
+            },
+            // Continue with more properties to reach 32
+            {
+                id: 9,
+                title: "Office Space in Business District",
+                location: "Daun Penh, Phnom Penh",
+                price: 900,
+                type: "rent",
+                area: 120,
+                date: "6 days ago",
+                featured: false,
+                image: "office",
+                favorite: false
+            },
+            {
+                id: 10,
+                title: "Modern Apartment with Gym Access",
+                location: "Toul Kork, Phnom Penh",
+                price: 750,
+                type: "rent",
+                bedrooms: 2,
+                bathrooms: 2,
+                area: 75,
+                date: "6 days ago",
+                featured: false,
+                image: "apartment",
+                favorite: false
+            },
+            // Add more properties as needed to reach 32
+            {
+                id: 11,
+                title: "Co-Working Space in City Center",
+                location: "7 Makara, Phnom Penh",
+                price: 1500,
+                type: "rent",
+                area: 150,
+                date: "1 week ago",
+                featured: false,
+                image: "commercial",
+                favorite: false
+            },
+            {
+                id: 12,
+                title: "Serviced Apartment with Daily Cleaning",
+                location: "Boeung Keng Kang, Phnom Penh",
+                price: 950,
+                type: "rent",
+                bedrooms: 1,
+                bathrooms: 1,
+                area: 55,
+                date: "1 week ago",
+                featured: false,
+                image: "apartment",
+                favorite: false
+            },
+            // Continue adding properties...
+            {
+                id: 13,
+                title: "Riverside Apartment with Balcony",
+                location: "Chroy Changvar, Phnom Penh",
+                price: 1100,
+                type: "rent",
+                bedrooms: 2,
+                bathrooms: 2,
+                area: 90,
+                date: "1 week ago",
+                featured: false,
+                image: "apartment",
+                favorite: false
+            },
+            {
+                id: 14,
+                title: "Modern Shophouse for Business",
+                location: "Meanchey, Phnom Penh",
+                price: 1300,
+                type: "rent",
+                area: 120,
+                date: "1 week ago",
+                featured: false,
+                image: "commercial",
+                favorite: false
+            },
+            {
+                id: 15,
+                title: "Penthouse with Rooftop Terrace",
+                location: "Tonle Bassac, Phnom Penh",
+                price: 2200,
+                type: "rent",
+                bedrooms: 3,
+                bathrooms: 3,
+                area: 180,
+                date: "1 week ago",
+                featured: false,
+                image: "penthouse",
+                favorite: false
+            },
+            {
+                id: 16,
+                title: "Budget Room in Shared House",
+                location: "Russey Keo, Phnom Penh",
+                price: 120,
+                type: "rent",
+                area: 15,
+                date: "2 weeks ago",
+                featured: false,
+                image: "room",
+                favorite: false
+            },
+            // Continue adding more properties to reach 32...
+            {
+                id: 17,
+                title: "Luxury Condo with Swimming Pool",
+                location: "BKK1, Phnom Penh",
+                price: 1350,
+                type: "rent",
+                bedrooms: 2,
+                bathrooms: 2,
+                area: 95,
+                date: "2 weeks ago",
+                featured: false,
+                image: "condo",
+                favorite: false
+            },
+            {
+                id: 18,
+                title: "Family House Near International School",
+                location: "Sen Sok, Phnom Penh",
+                price: 1600,
+                type: "rent",
+                bedrooms: 4,
+                bathrooms: 3,
+                area: 180,
+                date: "2 weeks ago",
+                featured: false,
+                image: "house",
+                favorite: false
+            },
+            {
+                id: 19,
+                title: "Modern Office in Business Hub",
+                location: "Koh Pich, Phnom Penh",
+                price: 2800,
+                type: "rent",
+                area: 200,
+                date: "2 weeks ago",
+                featured: false,
+                image: "office",
+                favorite: false
+            },
+            {
+                id: 20,
+                title: "Studio Apartment for Students",
+                location: "Tuol Kork, Phnom Penh",
+                price: 280,
+                type: "rent",
+                bedrooms: 0,
+                bathrooms: 1,
+                area: 35,
+                date: "2 weeks ago",
+                featured: false,
+                image: "studio",
+                favorite: false
+            },
+            // Continue with more properties...
+            {
+                id: 21,
+                title: "Luxury Apartment with Concierge",
+                location: "Tonle Bassac, Phnom Penh",
+                price: 1800,
+                type: "rent",
+                bedrooms: 3,
+                bathrooms: 2,
+                area: 110,
+                date: "3 weeks ago",
+                featured: false,
+                image: "apartment",
+                favorite: false
+            },
+            {
+                id: 22,
+                title: "Traditional House in Siem Reap",
+                location: "Siem Reap",
+                price: 250,
+                type: "rent",
+                bedrooms: 2,
+                bathrooms: 1,
+                area: 80,
+                date: "3 weeks ago",
+                featured: false,
+                image: "house",
+                favorite: false
+            },
+            {
+                id: 23,
+                title: "Beach Bungalow in Kep",
+                location: "Kep",
+                price: 400,
+                type: "rent",
+                bedrooms: 1,
+                bathrooms: 1,
+                area: 50,
+                date: "3 weeks ago",
+                featured: false,
+                image: "bungalow",
+                favorite: false
+            },
+            {
+                id: 24,
+                title: "Commercial Space in Battambang",
+                location: "Battambang",
+                price: 500,
+                type: "rent",
+                area: 100,
+                date: "3 weeks ago",
+                featured: false,
+                image: "commercial",
+                favorite: false
+            },
+            {
+                id: 25,
+                title: "Modern Villa in Sihanoukville",
+                location: "Sihanoukville",
+                price: 1200,
+                type: "rent",
+                bedrooms: 3,
+                bathrooms: 3,
+                area: 220,
+                date: "4 weeks ago",
+                featured: false,
+                image: "villa",
+                favorite: false
+            },
+            {
+                id: 26,
+                title: "Apartment Near Aeon Mall",
+                location: "Toul Kork, Phnom Penh",
+                price: 700,
+                type: "rent",
+                bedrooms: 2,
+                bathrooms: 2,
+                area: 80,
+                date: "4 weeks ago",
+                featured: false,
+                image: "apartment",
+                favorite: false
+            },
+            {
+                id: 27,
+                title: "Retail Space in Popular Area",
+                location: "Central Market, Phnom Penh",
+                price: 1000,
+                type: "rent",
+                area: 60,
+                date: "4 weeks ago",
+                featured: false,
+                image: "commercial",
+                favorite: false
+            },
+            {
+                id: 28,
+                title: "Budget Apartment for Couples",
+                location: "Meanchey, Phnom Penh",
+                price: 320,
+                type: "rent",
+                bedrooms: 1,
+                bathrooms: 1,
+                area: 50,
+                date: "1 month ago",
+                featured: false,
+                image: "apartment",
+                favorite: false
+            },
+            {
+                id: 29,
+                title: "Luxury Penthouse in Koh Pich",
+                location: "Koh Pich, Phnom Penh",
+                price: 3500,
+                type: "rent",
+                bedrooms: 4,
+                bathrooms: 4,
+                area: 280,
+                date: "1 month ago",
+                featured: false,
+                image: "penthouse",
+                favorite: false
+            },
+            {
+                id: 30,
+                title: "Office Space with Meeting Rooms",
+                location: "Daun Penh, Phnom Penh",
+                price: 1700,
+                type: "rent",
+                area: 180,
+                date: "1 month ago",
+                featured: false,
+                image: "office",
+                favorite: false
+            },
+            {
+                id: 31,
+                title: "Family House in Quiet Neighborhood",
+                location: "Chbar Ampov, Phnom Penh",
+                price: 650,
+                type: "rent",
+                bedrooms: 3,
+                bathrooms: 2,
+                area: 140,
+                date: "1 month ago",
+                featured: false,
+                image: "house",
+                favorite: false
+            },
+            {
+                id: 32,
+                title: "Modern Studio with Balcony",
+                location: "Boeung Keng Kang, Phnom Penh",
+                price: 450,
+                type: "rent",
+                bedrooms: 0,
+                bathrooms: 1,
+                area: 40,
+                date: "1 month ago",
+                featured: false,
+                image: "studio",
+                favorite: false
+            }
+        ];
+
+        // DOM Elements
+        const propertiesGrid = document.getElementById('properties-grid');
+        const paginationContainer = document.getElementById('pagination-container');
+        const sortSelect = document.getElementById('sort-by');
+        const showingCount = document.getElementById('showing-count');
+        const totalCount = document.getElementById('total-count');
+        const toast = document.getElementById('toast');
+
+        // Initialize the application
+        document.addEventListener('DOMContentLoaded', function() {
+            loadProperties();
+            setupEventListeners();
+        });
+
+        // Function to load properties
+        function loadProperties(properties = rentalProperties) {
+            propertiesGrid.innerHTML = '';
+            
+            if (properties.length === 0) {
+                propertiesGrid.innerHTML = '<div class="no-properties" style="grid-column: 1 / -1; text-align: center; padding: 40px; color: #666;">No properties found matching your criteria.</div>';
+                return;
+            }
+            
+            properties.forEach(property => {
+                const propertyCard = createPropertyCard(property);
+                propertiesGrid.appendChild(propertyCard);
+            });
+            
+            // Update showing count
+            updateShowingCount(properties);
+            
+            // Generate pagination
+            generatePagination();
+        }
+
+        // Function to create a property card element
+        function createPropertyCard(property) {
+            const card = document.createElement('div');
+            card.className = 'property-card';
+            card.dataset.id = property.id;
+            
+            // Format price display
+            const priceDisplay = `$${property.price.toLocaleString()}/month`;
+            
+            // Generate property features text
+            let featuresText = 'Rent';
+            if (property.bedrooms !== undefined) featuresText += ` • ${property.bedrooms} Bedroom${property.bedrooms !== 1 ? 's' : ''}`;
+            if (property.bathrooms !== undefined) featuresText += ` • ${property.bathrooms} Bathroom${property.bathrooms !== 1 ? 's' : ''}`;
+            if (property.area) featuresText += ` • ${property.area}m²`;
+            
+            card.innerHTML = `
+                <div class="property-image">
+                    <div class="property-badge">For Rent</div>
+                    ${property.featured ? '<div class="property-featured">Featured</div>' : ''}
+                    <button class="favorite-btn ${property.favorite ? 'active' : ''}" data-id="${property.id}">
+                        <i class="${property.favorite ? 'fas' : 'far'} fa-heart"></i>
+                    </button>
+                    <span>Property Image</span>
+                </div>
+                <div class="property-details">
+                    <div class="property-date">Posted: ${property.date}</div>
+                    <h3 class="property-title">${property.title}</h3>
+                    <div class="property-location">
+                        <i class="fas fa-map-marker-alt"></i> ${property.location}
+                    </div>
+                    <div class="property-features">${featuresText}</div>
+                    <div class="property-price">${priceDisplay}</div>
+                    <div class="property-actions">
+                        <a href="#" class="btn view-details-btn" data-id="${property.id}">View Details</a>
+                        <a href="#" class="btn btn-primary contact-agent-btn" data-id="${property.id}">Contact Agent</a>
+                    </div>
+                </div>
+            `;
+            
+            return card;
+        }
+
+        // Function to update showing count
+        function updateShowingCount(properties) {
+            const start = 1;
+            const end = properties.length;
+            const total = rentalProperties.length;
+            
+            showingCount.textContent = `${start}-${end}`;
+            totalCount.textContent = total;
+        }
+
+        // Function to generate pagination
+        function generatePagination() {
+            paginationContainer.innerHTML = '';
+            
+            // In a real implementation, this would be dynamic based on the total number of pages
+            const totalPages = 5;
+            const currentPage = 1;
+            
+            // Previous button
+            const prevLink = document.createElement('a');
+            prevLink.href = '#';
+            prevLink.innerHTML = '<i class="fas fa-chevron-left"></i>';
+            prevLink.className = currentPage === 1 ? 'disabled' : '';
+            prevLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                if (currentPage > 1) {
+                    // Go to previous page
+                    showToast(`Navigating to page ${currentPage - 1}`, 'info');
+                }
+            });
+            paginationContainer.appendChild(prevLink);
+            
+            // Page numbers
+            for (let i = 1; i <= totalPages; i++) {
+                const pageLink = document.createElement('a');
+                pageLink.href = '#';
+                pageLink.textContent = i;
+                pageLink.className = i === currentPage ? 'active' : '';
+                pageLink.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    // Go to specific page
+                    showToast(`Navigating to page ${i}`, 'info');
+                });
+                paginationContainer.appendChild(pageLink);
+            }
+            
+            // Next button
+            const nextLink = document.createElement('a');
+            nextLink.href = '#';
+            nextLink.innerHTML = '<i class="fas fa-chevron-right"></i>';
+            nextLink.className = currentPage === totalPages ? 'disabled' : '';
+            nextLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                if (currentPage < totalPages) {
+                    // Go to next page
+                    showToast(`Navigating to page ${currentPage + 1}`, 'info');
+                }
+            });
+            paginationContainer.appendChild(nextLink);
+        }
+
+        // Function to setup event listeners
+        function setupEventListeners() {
+            // Sort functionality
+            sortSelect.addEventListener('change', function() {
+                sortProperties(this.value);
+            });
+            
+            // Language selector
+            const languageButtons = document.querySelectorAll('.language-selector button');
+            languageButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    languageButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    // In a real implementation, this would change the site language
+                    showToast(`Language changed to: ${this.textContent}`, 'info');
+                });
+            });
+            
+            // Navigation links
+            const navLinks = document.querySelectorAll('.main-nav a');
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    navLinks.forEach(l => l.classList.remove('active'));
+                    this.classList.add('active');
+                    // In a real implementation, this would navigate to the selected page
+                    showToast(`Navigate to: ${this.textContent}`, 'info');
+                });
+            });
+            
+            // Post property button
+            const postPropertyBtn = document.querySelector('.post-property-btn');
+            postPropertyBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                // In a real implementation, this would open a property posting form
+                showToast('Property posting form would open here in a real implementation.', 'info');
+            });
+            
+            // Login link
+            const loginLink = document.querySelector('.login-link');
+            loginLink.addEventListener('click', function(e) {
+                e.preventDefault();
+                // In a real implementation, this would open a login modal
+                showToast('Login modal would open here in a real implementation.', 'info');
+            });
+            
+            // Property card interactions
+            document.addEventListener('click', function(e) {
+                // Favorite button
+                if (e.target.closest('.favorite-btn')) {
+                    const button = e.target.closest('.favorite-btn');
+                    const propertyId = button.getAttribute('data-id');
+                    toggleFavorite(propertyId, button);
+                }
+                
+                // View details button
+                if (e.target.closest('.view-details-btn')) {
+                    const button = e.target.closest('.view-details-btn');
+                    const propertyId = button.getAttribute('data-id');
+                    viewPropertyDetails(propertyId);
+                }
+                
+                // Contact agent button
+                if (e.target.closest('.contact-agent-btn')) {
+                    const button = e.target.closest('.contact-agent-btn');
+                    const propertyId = button.getAttribute('data-id');
+                    contactAgent(propertyId);
+                }
+                
+                // Property card click (excluding buttons)
+                if (e.target.closest('.property-card') && 
+                    !e.target.closest('.favorite-btn') && 
+                    !e.target.closest('.property-actions')) {
+                    const card = e.target.closest('.property-card');
+                    const propertyId = card.getAttribute('data-id');
+                    viewPropertyDetails(propertyId);
+                }
+            });
+        }
+
+        // Function to sort properties
+        function sortProperties(sortBy) {
+            let sortedProperties = [...rentalProperties];
+            
+            switch(sortBy) {
+                case 'price-low':
+                    sortedProperties.sort((a, b) => a.price - b.price);
+                    break;
+                case 'price-high':
+                    sortedProperties.sort((a, b) => b.price - a.price);
+                    break;
+                case 'popular':
+                    // In a real implementation, this would sort by popularity metrics
+                    sortedProperties.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+                    break;
+                case 'newest':
+                default:
+                    // Default to newest first (already sorted by date in our data)
+                    break;
+            }
+            
+            loadProperties(sortedProperties);
+            showToast(`Properties sorted by: ${sortSelect.options[sortSelect.selectedIndex].text}`, 'info');
+        }
+
+        // Function to toggle favorite
+        function toggleFavorite(propertyId, button) {
+            const property = rentalProperties.find(p => p.id == propertyId);
+            if (property) {
+                property.favorite = !property.favorite;
+                
+                const icon = button.querySelector('i');
+                if (property.favorite) {
+                    button.classList.add('active');
+                    icon.classList.remove('far');
+                    icon.classList.add('fas');
+                    showToast('Property added to favorites', 'success');
+                } else {
+                    button.classList.remove('active');
+                    icon.classList.remove('fas');
+                    icon.classList.add('far');
+                    showToast('Property removed from favorites', 'info');
+                }
+            }
+        }
+
+        // Function to view property details
+        function viewPropertyDetails(propertyId) {
+            const property = rentalProperties.find(p => p.id == propertyId) || rentalProperties[0];
+            // In a real implementation, this would navigate to a property details page
+            showToast(`Viewing details for: ${property.title}`, 'info');
+        }
+
+        // Function to contact agent
+        function contactAgent(propertyId) {
+            const property = rentalProperties.find(p => p.id == propertyId) || rentalProperties[0];
+            // In a real implementation, this would open a contact form or modal
+            showToast(`Contacting agent for: ${property.title}`, 'info');
+        }
+
+        // Function to show toast notification
+        function showToast(message, type = 'info') {
+            toast.textContent = message;
+            toast.className = 'toast';
+            
+            // Set background color based on type
+            if (type === 'success') {
+                toast.style.backgroundColor = 'var(--success-green)';
+            } else if (type === 'error') {
+                toast.style.backgroundColor = 'var(--error-red)';
+            } else {
+                toast.style.backgroundColor = 'var(--primary-blue)';
+            }
+            
+            toast.classList.add('show');
+            
+            // Hide toast after 3 seconds
+            setTimeout(() => {
+                toast.classList.remove('show');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,1234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Land For Sale in Cambodia | CambodiaHousing.com</title>
+    <meta name="description" content="Find land for sale in Cambodia. Browse residential land, agricultural land, commercial land, and development plots across Phnom Penh, Siem Reap, and more.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* CSS Variables for Theme Colors */
+        :root {
+            --primary-blue: #1a4b8c;
+            --secondary-blue: #2c6cb0;
+            --accent-yellow: #f9c80e;
+            --white: #ffffff;
+            --light-gray: #f5f5f5;
+            --dark-gray: #333333;
+            --text-color: #444444;
+            --border-radius: 8px;
+            --box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            --transition: all 0.3s ease;
+        }
+
+        /* Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            color: var(--text-color);
+            line-height: 1.6;
+            background-color: var(--white);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background-color: var(--accent-yellow);
+            color: var(--dark-gray);
+            border: none;
+            border-radius: var(--border-radius);
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn:hover {
+            background-color: #e6b80a;
+            transform: translateY(-2px);
+        }
+
+        .btn-primary {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background-color: #153a6e;
+        }
+
+        .section-title {
+            text-align: center;
+            margin: 50px 0 30px;
+            color: var(--primary-blue);
+            font-size: 28px;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header-top {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo h1 {
+            color: var(--primary-blue);
+            font-size: 24px;
+        }
+
+        .logo span {
+            color: var(--accent-yellow);
+        }
+
+        .user-actions {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .language-selector {
+            display: flex;
+            gap: 8px;
+        }
+
+        .language-selector button {
+            background: none;
+            border: 1px solid var(--primary-blue);
+            padding: 5px 10px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: var(--transition);
+        }
+
+        .language-selector button.active {
+            background-color: var(--primary-blue);
+            color: var(--white);
+        }
+
+        .language-selector button:hover:not(.active) {
+            background-color: #f0f0f0;
+        }
+
+        .user-actions a {
+            font-weight: 500;
+        }
+
+        .user-actions .btn {
+            padding: 8px 15px;
+            font-size: 14px;
+        }
+
+        .main-nav ul {
+            display: flex;
+            background-color: var(--primary-blue);
+        }
+
+        .main-nav li {
+            position: relative;
+        }
+
+        .main-nav a {
+            display: block;
+            padding: 15px 20px;
+            color: var(--white);
+            font-weight: 500;
+            transition: background-color 0.3s;
+        }
+
+        .main-nav a:hover,
+        .main-nav a.active {
+            background-color: var(--secondary-blue);
+        }
+
+        /* Page Header */
+        .page-header {
+            background: linear-gradient(rgba(26, 75, 140, 0.8), rgba(26, 75, 140, 0.9)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2052&q=80') no-repeat center center;
+            background-size: cover;
+            color: var(--white);
+            padding: 60px 0;
+            text-align: center;
+        }
+
+        .page-header h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .page-header p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        /* Main Content Layout */
+        .main-content {
+            margin: 30px 0;
+        }
+
+        /* Listings Header */
+        .listings-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .listings-header h2 {
+            font-size: 22px;
+            color: var(--primary-blue);
+        }
+
+        .results-count {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .sort-options {
+            display: flex;
+            gap: 15px;
+            font-size: 14px;
+        }
+
+        .sort-options select {
+            padding: 8px 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            background-color: white;
+            font-size: 14px;
+        }
+
+        /* 8x4 Grid Layout */
+        .land-properties-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-template-rows: repeat(8, auto);
+            gap: 20px;
+        }
+
+        .property-card {
+            background-color: white;
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            box-shadow: var(--box-shadow);
+            transition: var(--transition);
+            border: 1px solid #eaeaea;
+            position: relative;
+        }
+
+        .property-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .property-image {
+            height: 160px;
+            background-color: #eee;
+            position: relative;
+            background: linear-gradient(45deg, #f0f0f0, #e0e0e0);
+            overflow: hidden;
+        }
+
+        .property-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+        }
+
+        .property-card:hover .property-image img {
+            transform: scale(1.05);
+        }
+
+        .property-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: var(--accent-yellow);
+            color: var(--dark-gray);
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 12px;
+            z-index: 2;
+        }
+
+        .property-featured {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-weight: 600;
+            font-size: 12px;
+            z-index: 2;
+        }
+
+        .property-details {
+            padding: 15px;
+        }
+
+        .property-date {
+            font-size: 11px;
+            color: #666;
+            margin-bottom: 8px;
+        }
+
+        .property-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--primary-blue);
+            line-height: 1.3;
+            height: 40px;
+            overflow: hidden;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+        }
+
+        .property-location {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+        }
+
+        .property-location i {
+            margin-right: 5px;
+            color: var(--primary-blue);
+        }
+
+        .property-features {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 12px;
+            line-height: 1.4;
+        }
+
+        .property-price {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--primary-blue);
+            margin-bottom: 10px;
+        }
+
+        .property-actions {
+            display: flex;
+            gap: 10px;
+        }
+
+        .property-actions .btn {
+            flex: 1;
+            text-align: center;
+            padding: 8px;
+            font-size: 14px;
+        }
+
+        /* Pagination */
+        .pagination {
+            display: flex;
+            justify-content: center;
+            margin-top: 40px;
+            gap: 5px;
+        }
+
+        .pagination a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            color: var(--text-color);
+            font-weight: 500;
+            transition: var(--transition);
+        }
+
+        .pagination a:hover,
+        .pagination a.active {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            border-color: var(--primary-blue);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--primary-blue);
+            color: var(--white);
+            padding: 50px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .footer-column h3 {
+            margin-bottom: 20px;
+            font-size: 18px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background-color: var(--accent-yellow);
+        }
+
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-column a:hover {
+            color: var(--accent-yellow);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background-color: var(--accent-yellow);
+            color: var(--dark-gray);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 14px;
+        }
+
+        /* Filter Section */
+        .filter-section {
+            background-color: var(--light-gray);
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin-bottom: 30px;
+        }
+
+        .filter-form {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+
+        .filter-group {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .filter-group label {
+            margin-bottom: 5px;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        .filter-group select,
+        .filter-group input {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .filter-actions {
+            display: flex;
+            gap: 10px;
+            align-items: flex-end;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background-color: white;
+            border-radius: var(--border-radius);
+            width: 90%;
+            max-width: 600px;
+            max-height: 90vh;
+            overflow-y: auto;
+            padding: 30px;
+            position: relative;
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--dark-gray);
+        }
+
+        .modal-header {
+            margin-bottom: 20px;
+        }
+
+        .modal-header h2 {
+            color: var(--primary-blue);
+        }
+
+        .modal-body {
+            margin-bottom: 20px;
+        }
+
+        .modal-footer {
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+        /* Loading Animation */
+        .loading {
+            display: none;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .loading-spinner {
+            border: 4px solid rgba(0, 0, 0, 0.1);
+            border-left-color: var(--primary-blue);
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 10px;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 1200px) {
+            .land-properties-grid {
+                grid-template-columns: repeat(3, 1fr);
+                grid-template-rows: repeat(10, auto);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .header-top {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .main-nav ul {
+                flex-wrap: wrap;
+            }
+            
+            .land-properties-grid {
+                grid-template-columns: repeat(2, 1fr);
+                grid-template-rows: repeat(16, auto);
+            }
+            
+            .listings-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 15px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .page-header h1 {
+                font-size: 30px;
+            }
+            
+            .land-properties-grid {
+                grid-template-columns: 1fr;
+                grid-template-rows: repeat(32, auto);
+            }
+            
+            .sort-options {
+                width: 100%;
+                justify-content: space-between;
+            }
+            
+            .filter-form {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .main-nav ul {
+                flex-direction: column;
+            }
+            
+            .main-nav li {
+                width: 100%;
+            }
+            
+            .user-actions {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .property-actions {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="logo">
+                    <h1>Cambodia<span>Housing</span>.com</h1>
+                </div>
+                <div class="user-actions">
+                    <div class="language-selector">
+                        <button class="active">English</button>
+                        <button>ខ្មែរ</button>
+                    </div>
+                    <a href="#" class="sign-in-btn">Sign In</a>
+                    <a href="#" class="btn post-property-btn">Post Property</a>
+                </div>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="for-rent.html">For Rent</a></li>
+                    <li><a href="for-sale.html">For Sale</a></li>
+                    <li><a href="apartment-condo.html">Apartment/Condo</a></li>
+                    <li><a href="commercial.html">Commercial</a></li>
+                    <li><a href="land.html" class="active">Land</a></li>
+                    <li><a href="agents.html">Agents</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Land For Sale in Cambodia</h1>
+            <p>Find your perfect land plot from our extensive collection of residential land, agricultural land, commercial land, and development plots</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <div class="main-content">
+            <!-- Filter Section -->
+            <section class="filter-section">
+                <form class="filter-form" id="property-filter">
+                    <div class="filter-group">
+                        <label for="location">Location</label>
+                        <select id="location">
+                            <option value="">All Locations</option>
+                            <option value="phnom-penh">Phnom Penh</option>
+                            <option value="siem-reap">Siem Reap</option>
+                            <option value="sihanoukville">Sihanoukville</option>
+                            <option value="battambang">Battambang</option>
+                            <option value="kampot">Kampot</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="land-type">Land Type</label>
+                        <select id="land-type">
+                            <option value="">All Types</option>
+                            <option value="residential">Residential</option>
+                            <option value="commercial">Commercial</option>
+                            <option value="agricultural">Agricultural</option>
+                            <option value="development">Development</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label for="min-price">Min Price ($)</label>
+                        <input type="number" id="min-price" placeholder="0">
+                    </div>
+                    <div class="filter-group">
+                        <label for="max-price">Max Price ($)</label>
+                        <input type="number" id="max-price" placeholder="Any">
+                    </div>
+                    <div class="filter-actions">
+                        <button type="button" class="btn" id="apply-filters">Apply Filters</button>
+                        <button type="reset" class="btn btn-primary" id="reset-filters">Reset</button>
+                    </div>
+                </form>
+            </section>
+
+            <!-- Property Listings -->
+            <main class="listings">
+                <div class="listings-header">
+                    <div>
+                        <h2>Land For Sale</h2>
+                        <div class="results-count">Showing <span id="showing-count">1-32</span> of <span id="total-count">142</span> properties</div>
+                    </div>
+                    <div class="sort-options">
+                        <select id="sort-properties">
+                            <option value="newest">Sort by: Newest</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="popular">Most Popular</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="loading" id="loading-indicator">
+                    <div class="loading-spinner"></div>
+                    <p>Loading properties...</p>
+                </div>
+
+                <div class="land-properties-grid" id="properties-container">
+                    <!-- Properties will be loaded here by JavaScript -->
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination" id="pagination-container">
+                    <!-- Pagination will be generated by JavaScript -->
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>About CambodiaHousing</h3>
+                    <p>Cambodia's premier real estate platform connecting buyers, sellers, renters, and agents across the country.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="for-rent.html">For Rent</a></li>
+                        <li><a href="for-sale.html">For Sale</a></li>
+                        <li><a href="apartment-condo.html">Apartment/Condo</a></li>
+                        <li><a href="land.html">Land</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Land Types</h3>
+                    <ul>
+                        <li><a href="#">Residential Land</a></li>
+                        <li><a href="#">Agricultural Land</a></li>
+                        <li><a href="#">Commercial Land</a></li>
+                        <li><a href="#">Beachfront Land</a></li>
+                        <li><a href="#">Development Land</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li>📍 Unit 812, #DDT Tower, Diamond Island, Khan Chamkar Mon, Phnom Penh</li>
+                        <li>📞 +855 95 789 219</li>
+                        <li>✉️ cam.properties168@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 CambodiaHousing.com. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Property Detail Modal -->
+    <div class="modal" id="property-modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-modal">&times;</span>
+            <div class="modal-header">
+                <h2 id="modal-title">Property Details</h2>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <!-- Property details will be loaded here -->
+            </div>
+            <div class="modal-footer">
+                <button class="btn" id="close-modal-btn">Close</button>
+                <button class="btn btn-primary" id="contact-seller-btn">Contact Seller</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Property data
+        const properties = [
+            {
+                id: 1,
+                title: "Riverside Land Plot for Development",
+                location: "Chroy Changvar, Phnom Penh",
+                features: "Land • 500 m² • River View • Residential Zone",
+                price: 180000,
+                date: "1 day ago",
+                type: "residential",
+                featured: true,
+                image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: 2,
+                title: "Large Agricultural Land for Farming",
+                location: "Kandal Province",
+                features: "Land • 5 Hectares • Fertile Soil • Road Access",
+                price: 150000,
+                date: "2 days ago",
+                type: "agricultural",
+                featured: false,
+                image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: 3,
+                title: "Commercial Land in Prime Location",
+                location: "Meanchey, Phnom Penh",
+                features: "Land • 1000 m² • Commercial Zone • Main Road",
+                price: 320000,
+                date: "3 days ago",
+                type: "commercial",
+                featured: true,
+                image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: 4,
+                title: "Residential Land with City View",
+                location: "Sen Sok, Phnom Penh",
+                features: "Land • 300 m² • Residential • Good Elevation",
+                price: 95000,
+                date: "4 days ago",
+                type: "residential",
+                featured: false,
+                image: "https://images.unsplash.com/photo-1574362848149-11496d93a7c7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: 5,
+                title: "Beachfront Land in Sihanoukville",
+                location: "Ochheuteal Beach, Sihanoukville",
+                features: "Land • 800 m² • Beach Front • Tourism Zone",
+                price: 450000,
+                date: "5 days ago",
+                type: "development",
+                featured: false,
+                image: "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: 6,
+                title: "Agricultural Land for Rice Farming",
+                location: "Takeo Province",
+                features: "Land • 3 Hectares • Rice Field • Water Access",
+                price: 75000,
+                date: "6 days ago",
+                type: "agricultural",
+                featured: false,
+                image: "https://images.unsplash.com/photo-1593115057322-e94b77572f20?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: 7,
+                title: "Land for Residential Development",
+                location: "Chbar Ampov, Phnom Penh",
+                features: "Land • 800 m² • Residential Zone • Good Access",
+                price: 200000,
+                date: "1 week ago",
+                type: "residential",
+                featured: false,
+                image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+            },
+            {
+                id: 8,
+                title: "Mountain View Land in Kampot",
+                location: "Kampot",
+                features: "Land • 2 Hectares • Mountain View • Peaceful Area",
+                price: 120000,
+                date: "1 week ago",
+                type: "development",
+                featured: true,
+                image: "https://images.unsplash.com/photo-1513584684374-8bab748fbf90?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+            }
+        ];
+
+        // DOM Elements
+        const propertiesContainer = document.getElementById('properties-container');
+        const paginationContainer = document.getElementById('pagination-container');
+        const loadingIndicator = document.getElementById('loading-indicator');
+        const showingCount = document.getElementById('showing-count');
+        const totalCount = document.getElementById('total-count');
+        const sortSelect = document.getElementById('sort-properties');
+        const applyFiltersBtn = document.getElementById('apply-filters');
+        const resetFiltersBtn = document.getElementById('reset-filters');
+        const propertyModal = document.getElementById('property-modal');
+        const closeModalBtn = document.getElementById('close-modal');
+        const closeModalBtn2 = document.getElementById('close-modal-btn');
+        const contactSellerBtn = document.getElementById('contact-seller-btn');
+        const modalTitle = document.getElementById('modal-title');
+        const modalBody = document.getElementById('modal-body');
+
+        // State variables
+        let currentPage = 1;
+        const itemsPerPage = 8;
+        let filteredProperties = [...properties];
+        let currentSort = 'newest';
+
+        // Initialize the page
+        document.addEventListener('DOMContentLoaded', function() {
+            renderProperties();
+            setupEventListeners();
+        });
+
+        // Set up event listeners
+        function setupEventListeners() {
+            // Sort functionality
+            sortSelect.addEventListener('change', function() {
+                currentSort = this.value;
+                sortProperties();
+                renderProperties();
+            });
+
+            // Filter functionality
+            applyFiltersBtn.addEventListener('click', applyFilters);
+            resetFiltersBtn.addEventListener('click', resetFilters);
+
+            // Modal functionality
+            closeModalBtn.addEventListener('click', closeModal);
+            closeModalBtn2.addEventListener('click', closeModal);
+            contactSellerBtn.addEventListener('click', contactSeller);
+            
+            // Close modal when clicking outside
+            window.addEventListener('click', function(event) {
+                if (event.target === propertyModal) {
+                    closeModal();
+                }
+            });
+
+            // Language selector
+            const languageButtons = document.querySelectorAll('.language-selector button');
+            languageButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    languageButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                });
+            });
+
+            // Sign in and post property buttons
+            document.querySelector('.sign-in-btn').addEventListener('click', function(e) {
+                e.preventDefault();
+                alert('Sign in functionality would be implemented here');
+            });
+
+            document.querySelector('.post-property-btn').addEventListener('click', function(e) {
+                e.preventDefault();
+                alert('Post property functionality would be implemented here');
+            });
+        }
+
+        // Render properties based on current state
+        function renderProperties() {
+            // Show loading indicator
+            loadingIndicator.style.display = 'block';
+            propertiesContainer.innerHTML = '';
+
+            // Calculate pagination
+            const startIndex = (currentPage - 1) * itemsPerPage;
+            const endIndex = startIndex + itemsPerPage;
+            const propertiesToShow = filteredProperties.slice(startIndex, endIndex);
+
+            // Simulate loading delay
+            setTimeout(() => {
+                // Hide loading indicator
+                loadingIndicator.style.display = 'none';
+
+                // Update results count
+                showingCount.textContent = `${startIndex + 1}-${Math.min(endIndex, filteredProperties.length)}`;
+                totalCount.textContent = filteredProperties.length;
+
+                // Render properties
+                propertiesToShow.forEach(property => {
+                    const propertyCard = createPropertyCard(property);
+                    propertiesContainer.appendChild(propertyCard);
+                });
+
+                // Render pagination
+                renderPagination();
+            }, 500);
+        }
+
+        // Create a property card element
+        function createPropertyCard(property) {
+            const card = document.createElement('div');
+            card.className = 'property-card';
+            card.dataset.id = property.id;
+
+            card.innerHTML = `
+                <div class="property-image">
+                    <img src="${property.image}" alt="${property.title}">
+                    <div class="property-badge">For Sale</div>
+                    ${property.featured ? '<div class="property-featured">Featured</div>' : ''}
+                </div>
+                <div class="property-details">
+                    <div class="property-date">Posted: ${property.date}</div>
+                    <h3 class="property-title">${property.title}</h3>
+                    <div class="property-location">
+                        <i class="fas fa-map-marker-alt"></i> ${property.location}
+                    </div>
+                    <div class="property-features">${property.features}</div>
+                    <div class="property-price">$${property.price.toLocaleString()}</div>
+                    <div class="property-actions">
+                        <a href="#" class="btn view-details-btn">View Details</a>
+                        <a href="#" class="btn btn-primary contact-seller-btn">Contact Seller</a>
+                    </div>
+                </div>
+            `;
+
+            // Add event listeners to buttons
+            const viewDetailsBtn = card.querySelector('.view-details-btn');
+            const contactSellerBtn = card.querySelector('.contact-seller-btn');
+
+            viewDetailsBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                showPropertyDetails(property.id);
+            });
+
+            contactSellerBtn.addEventListener('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                contactSeller(property.id);
+            });
+
+            // Add click event to the whole card
+            card.addEventListener('click', function() {
+                showPropertyDetails(property.id);
+            });
+
+            return card;
+        }
+
+        // Render pagination
+        function renderPagination() {
+            const totalPages = Math.ceil(filteredProperties.length / itemsPerPage);
+            paginationContainer.innerHTML = '';
+
+            // Previous button
+            if (currentPage > 1) {
+                const prevLink = document.createElement('a');
+                prevLink.href = '#';
+                prevLink.innerHTML = '&laquo;';
+                prevLink.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    currentPage--;
+                    renderProperties();
+                });
+                paginationContainer.appendChild(prevLink);
+            }
+
+            // Page numbers
+            for (let i = 1; i <= totalPages; i++) {
+                const pageLink = document.createElement('a');
+                pageLink.href = '#';
+                pageLink.textContent = i;
+                if (i === currentPage) {
+                    pageLink.classList.add('active');
+                }
+                pageLink.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    currentPage = i;
+                    renderProperties();
+                });
+                paginationContainer.appendChild(pageLink);
+            }
+
+            // Next button
+            if (currentPage < totalPages) {
+                const nextLink = document.createElement('a');
+                nextLink.href = '#';
+                nextLink.innerHTML = '&raquo;';
+                nextLink.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    currentPage++;
+                    renderProperties();
+                });
+                paginationContainer.appendChild(nextLink);
+            }
+        }
+
+        // Sort properties
+        function sortProperties() {
+            switch (currentSort) {
+                case 'price-low':
+                    filteredProperties.sort((a, b) => a.price - b.price);
+                    break;
+                case 'price-high':
+                    filteredProperties.sort((a, b) => b.price - a.price);
+                    break;
+                case 'popular':
+                    // For demo purposes, we'll sort by whether it's featured
+                    filteredProperties.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+                    break;
+                case 'newest':
+                default:
+                    // Default sorting by date (newest first)
+                    // In a real app, you would parse the date strings
+                    filteredProperties.sort((a, b) => {
+                        // Simple demo sorting by ID (higher ID = newer)
+                        return b.id - a.id;
+                    });
+                    break;
+            }
+        }
+
+        // Apply filters
+        function applyFilters() {
+            const locationFilter = document.getElementById('location').value;
+            const typeFilter = document.getElementById('land-type').value;
+            const minPrice = document.getElementById('min-price').value;
+            const maxPrice = document.getElementById('max-price').value;
+
+            filteredProperties = properties.filter(property => {
+                // Location filter
+                if (locationFilter && !property.location.toLowerCase().includes(locationFilter)) {
+                    return false;
+                }
+
+                // Type filter
+                if (typeFilter && property.type !== typeFilter) {
+                    return false;
+                }
+
+                // Price filters
+                if (minPrice && property.price < parseInt(minPrice)) {
+                    return false;
+                }
+
+                if (maxPrice && property.price > parseInt(maxPrice)) {
+                    return false;
+                }
+
+                return true;
+            });
+
+            currentPage = 1;
+            sortProperties();
+            renderProperties();
+        }
+
+        // Reset filters
+        function resetFilters() {
+            document.getElementById('location').value = '';
+            document.getElementById('land-type').value = '';
+            document.getElementById('min-price').value = '';
+            document.getElementById('max-price').value = '';
+            
+            filteredProperties = [...properties];
+            currentPage = 1;
+            sortProperties();
+            renderProperties();
+        }
+
+        // Show property details in modal
+        function showPropertyDetails(propertyId) {
+            const property = properties.find(p => p.id === propertyId);
+            if (!property) return;
+
+            modalTitle.textContent = property.title;
+            modalBody.innerHTML = `
+                <div class="property-image" style="height: 200px; margin-bottom: 20px;">
+                    <img src="${property.image}" alt="${property.title}" style="width: 100%; height: 100%; object-fit: cover;">
+                </div>
+                <p><strong>Location:</strong> ${property.location}</p>
+                <p><strong>Features:</strong> ${property.features}</p>
+                <p><strong>Price:</strong> $${property.price.toLocaleString()}</p>
+                <p><strong>Posted:</strong> ${property.date}</p>
+                <p><strong>Type:</strong> ${property.type.charAt(0).toUpperCase() + property.type.slice(1)}</p>
+                <p>This property is located in a prime area with great potential for development. Contact us for more details and to schedule a viewing.</p>
+            `;
+
+            propertyModal.style.display = 'flex';
+        }
+
+        // Close modal
+        function closeModal() {
+            propertyModal.style.display = 'none';
+        }
+
+        // Contact seller
+        function contactSeller(propertyId) {
+            const property = properties.find(p => p.id === propertyId);
+            if (property) {
+                alert(`Contacting seller for: ${property.title}\n\nIn a real application, this would open a contact form or show seller details.`);
+            } else {
+                alert('Contacting seller...');
+            }
+            closeModal();
+        }
+    </script>
+</body>
+</html>
